@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="KasiQuest vanilla HTML, CSS, and JavaScript prototype."
+    />
+    <title>KasiQuest</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="phone-frame" aria-label="KasiQuest prototype">
+        <header class="app-header">
+          <div>
+            <p>KasiQuest</p>
+            <h1 id="rankLabel">Silver Guardian</h1>
+          </div>
+          <div class="xp-pill hover-lift" aria-live="polite">
+            <span class="icon" data-icon="trophy"></span>
+            <span id="xpLabel">42,800 XP</span>
+          </div>
+        </header>
+
+        <section class="township-card">
+          <div class="scene-sky" id="sceneSky">
+            <div class="sun"></div>
+            <div class="cloud cloud-one"></div>
+            <div class="cloud cloud-two"></div>
+            <div class="street">
+              <div class="building shop"><span>Spaza</span><i></i></div>
+              <div class="building clinic"><span>Clinic</span><i></i></div>
+              <div class="building home"><span>Home</span><i></i></div>
+            </div>
+            <div class="avatar" id="avatar">
+              <div class="avatar-torso">
+                <div class="avatar-head"></div>
+                <div class="avatar-body"></div>
+              </div>
+              <div class="avatar-leg left"></div>
+              <div class="avatar-leg right"></div>
+            </div>
+          </div>
+
+          <div class="scene-footer">
+            <div class="metric">
+              <span>Township Health</span>
+              <strong id="townshipHealthLabel">76%</strong>
+              <div class="meter"><i id="townshipHealthBar"></i></div>
+            </div>
+            <div class="metric">
+              <span>Avatar Energy</span>
+              <strong id="avatarEnergyLabel">71%</strong>
+              <div class="meter"><i id="avatarEnergyBar"></i></div>
+            </div>
+          </div>
+
+          <div class="scene-actions">
+            <button class="hover-lift" id="restoreButton" type="button">Maintain streak</button>
+            <button class="ghost-button hover-lift" id="inactiveButton" type="button">
+              Simulate inactive day
+            </button>
+          </div>
+        </section>
+
+        <section class="panel" id="panel" aria-live="polite"></section>
+
+        <nav class="tab-bar" aria-label="Primary navigation">
+          <button class="tab active" data-tab="home" title="Home" type="button">
+            <span class="icon" data-icon="home"></span>
+            <span>Home</span>
+          </button>
+          <button class="tab" data-tab="quests" title="Quests" type="button">
+            <span class="icon" data-icon="sparkles"></span>
+            <span>Quests</span>
+          </button>
+          <button class="tab" data-tab="map" title="Map" type="button">
+            <span class="icon" data-icon="map"></span>
+            <span>Map</span>
+          </button>
+          <button class="tab" data-tab="community" title="Community" type="button">
+            <span class="icon" data-icon="chat"></span>
+            <span>Community</span>
+          </button>
+          <button class="tab" data-tab="leaderboard" title="Leaderboard" type="button">
+            <span class="icon" data-icon="trophy"></span>
+            <span>Leaderboard</span>
+          </button>
+          <button class="tab" data-tab="wallet" title="Wallet" type="button">
+            <span class="icon" data-icon="wallet"></span>
+            <span>Wallet</span>
+          </button>
+        </nav>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
